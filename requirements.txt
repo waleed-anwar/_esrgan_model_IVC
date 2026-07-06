@@ -1,0 +1,15 @@
+tensorflow>=2.10
+tensorflow-hub
+tensorflow-io
+segmentation-models
+numpy
+scipy
+opencv-python
+nibabel
+scikit-image
+scikit-learn
+matplotlib
+pandas
+tqdm
+torch
+keras-hub
